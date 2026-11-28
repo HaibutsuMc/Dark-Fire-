@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a12">
+<title>Dark Fire — Dịch Addon MCPE Việt Hóa AI</title>
+<style>
+:root{--bg:#101a12;--panel:#19251b;--panel2:#202d20;--line:#344431;--green:#70d45c;--green2:#8ce477;--muted:#a6b09d;--gold:#e6c348;--red:#d87969;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#263b22 0,#142116 42%,#0e1711 100%);color:#e7eee2;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+.wrap{width:min(920px,calc(100% - 30px));margin:34px auto 60px}.topbox,.main-card,.hot{background:rgba(25,37,27,.94);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 35px #0004}.topbox{padding:20px 22px;margin-bottom:34px}.brandline{font:700 19px var(--mono);color:var(--green);margin-bottom:12px}.nav{display:flex;gap:9px;flex-wrap:wrap}.nav a,.tag{border:1px solid #45533b;border-radius:9px;padding:7px 13px;color:#aab5a0;text-decoration:none;font:15px var(--mono)}.nav a.active{border-color:#8d7931;color:var(--gold)}.hero{margin:0 0 28px}.eyebrow{font:16px var(--mono);letter-spacing:5px;color:var(--green);margin-bottom:12px}.hero h1{font:900 clamp(32px,6vw,54px)/1.15 var(--mono);letter-spacing:-2px;color:#f4f7ee;text-shadow:3px 3px #000;margin:0 0 20px}.hero p{font-size:clamp(17px,2.4vw,22px);color:var(--muted);margin:0}.main-card{padding:clamp(20px,5vw,48px);margin-bottom:36px}.notice{padding:13px 17px;border:1px solid var(--red);border-radius:12px;background:#3a211b;color:#f1d4cb;margin-bottom:28px}.drop{border:2px dashed #536849;border-radius:15px;background:repeating-linear-gradient(45deg,#243323,#243323 12px,#213020 12px,#213020 24px);padding:42px 18px;text-align:center;cursor:pointer;transition:.2s}.drop:hover,.drop.drag{border-color:var(--green);background:#293b27}.cube{width:82px;height:82px;border:2px solid #43563b;border-radius:12px;background:#142017;margin:0 auto 20px;display:grid;place-items:center;font-size:42px}.drop strong{display:block;font-size:21px;line-height:1.35}.drop small{display:block;color:var(--muted);font-size:17px;margin-top:8px}.formats{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0 28px}.tag{padding:6px 12px;font-size:14px}.section-label{font:15px var(--mono);letter-spacing:2px;color:#b7c0ae;margin:28px 0 15px}.rule{border:0;border-top:1px dashed #45533b;margin:30px 0}.choice{display:block;border:2px solid #394a35;border-radius:14px;padding:18px 20px;margin:14px 0;cursor:pointer;transition:.2s}.choice.selected{border-color:var(--green);background:#1c2b1d}.choice input{accent-color:var(--green);width:20px;height:20px;vertical-align:middle;margin:0 13px 0 0}.choice-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.choice-title{font-weight:750;font-size:20px;flex:1}.pill{font:700 14px var(--mono);padding:4px 10px;border:1px solid var(--green);border-radius:7px;color:var(--green)}.pill.warn{border-color:var(--red);color:#ef9c8e}.choice p{color:var(--muted);font-size:17px;margin:10px 0 0 35px}.advanced{border:1px solid #45533b;border-radius:12px;padding:14px 18px;margin:28px 0;color:#b7c0ae;font:16px var(--mono)}.advanced summary{cursor:pointer}.advanced label{display:block;margin-top:15px;font:15px system-ui;color:#dce5d5}.advanced input[type=text],.advanced input[type=password]{width:100%;margin-top:6px;padding:12px;border:1px solid #506346;border-radius:8px;background:#101a12;color:#fff}.checkrow{display:flex!important;align-items:center;gap:9px}.primary,.donate-btn,.copy-btn{width:100%;border:0;border-radius:11px;padding:17px 20px;font:800 22px var(--mono);cursor:pointer;transition:.18s}.primary{background:var(--green);color:#102010;box-shadow:0 6px #398b31;margin-top:8px}.primary:hover{background:var(--green2);transform:translateY(-1px)}.primary:disabled{opacity:.55;cursor:not-allowed;transform:none}.donate{border:2px solid #71652e;background:#292b1b;border-radius:15px;padding:24px;margin:34px 0}.donate h3{color:var(--gold);margin:0 0 6px;font-size:21px}.donate p{color:var(--muted);margin:0 0 20px;font-size:17px}.donate-btn{background:var(--gold);color:#201b08;font-size:18px}.copy-btn{width:auto;background:#111c14;border:1px solid #46543a;color:#e8eddf;font-size:16px;margin-top:12px;padding:12px 16px}.footnote{color:var(--muted);font-size:17px}.hot{padding:24px;margin-top:34px}.hot-head{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--green);font:700 18px var(--mono)}.hot-head a{color:var(--gold);text-decoration:none}.addon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}.addon{overflow:hidden;border:1px solid #47533c;border-radius:12px;background:#202b20}.addon-art{height:145px;background:linear-gradient(135deg,#a87962,#e6b18a 48%,#3e6651);display:grid;place-items:center;font-size:54px}.addon-body{padding:14px}.addon-body strong{display:block}.result{display:none;margin-top:24px;border:1px solid #536849;background:#142018;padding:18px;border-radius:12px}.result.show{display:block}.result pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#dce8d5;font:14px var(--mono)}.toast{color:var(--green);margin-top:12px;min-height:24px}.small{font-size:13px;color:var(--muted)}footer{text-align:center;color:#788575;padding:28px 0;font:13px var(--mono)}
+@media(max-width:600px){.wrap{width:calc(100% - 26px);margin-top:22px}.topbox{padding:16px}.main-card{padding:20px 17px}.choice{padding:16px}.choice p{margin-left:0}.choice-title{font-size:18px}.drop{padding:35px 12px}.hero h1{letter-spacing:-1.5px}.hot{padding:18px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="topbox">
+    <div class="brandline">⚒ Kho Addon Dark Fire</div>
+    <nav class="nav"><a class="active" href="#dich">👑 Độc Quyền</a><a href="#addon">Addon</a><a href="#addon">Shader</a><a href="#dich">📲 App Cài 1 Chạm</a></nav>
+  </header>
+  <section class="hero">
+    <div class="eyebrow">⚒ DARK FIRE</div>
+    <h1>Dịch Addon MCPE<br>Việt Hóa AI</h1>
+    <p>Công cụ <b>Dịch Addon MCPE</b> tự động bằng AI — thả file .mcaddon, .mcpack, .mctemplate vào đây để Việt hóa tên vật phẩm, mô tả, hội thoại trong game miễn phí.</p>
+  </section>
+  <section class="main-card" id="dich">
+    <div class="notice" id="notice" role="status">Chọn một file addon để bắt đầu. Giới hạn dung lượng 80MB.</div>
+    <input id="fileInput" type="file" accept=".mcaddon,.mcpack,.mcworld,.mctemplate,.zip" hidden>
+    <div class="drop" id="drop" tabindex="0" role="button" aria-label="Chọn tệp addon">
+      <div class="cube">📦</div>
+      <strong id="dropTitle">Kéo thả file vào đây, hoặc bấm để chọn</strong>
+      <small id="dropSub">1 file mỗi lần — tối đa 80MB</small>
+    </div>
+    <div class="formats"><span class="tag">.mcaddon</span><span class="tag">.mcpack</span><span class="tag">.mcworld</span><span class="tag">.mctemplate</span><span class="tag">.zip</span></div>
+    <hr class="rule">
+    <div class="section-label">CHỌN CÁCH DỊCH</div>
+    <label class="choice selected"><div class="choice-head"><input type="radio" name="mode" value="normal" checked><span class="choice-title">Dịch bình thường</span><span class="pill">Miễn phí</span></div><p>Dịch bằng AI dùng chung của web. Nhanh, dịch hay, nhưng nếu web đang đông người dùng cùng lúc có thể phải đợi hoặc một phần nhỏ chưa dịch được ngay.</p></label>
+    <label class="choice"><div class="choice-head"><input type="radio" name="mode" value="gemini"><span class="choice-title">Dùng key Gemini của riêng mình</span><span class="pill">Dịch hay hơn</span></div><p>Nếu bạn có key Gemini riêng — dịch không bị ảnh hưởng bởi người khác đang dùng web, luôn ra kết quả tốt nhất.</p></label>
+    <label class="choice"><div class="choice-head"><input type="radio" name="mode" value="google"><span class="choice-title">Dịch nhanh bằng Google Dịch</span><span class="pill warn">Có thể không hay</span></div><p>Không cần key, dịch được ngay. Đây là kiểu dịch máy đơn thuần — câu chữ có thể không mượt bằng AI, và đôi khi lỗi tùy lúc. Hợp khi bạn chỉ cần hiểu đại khái, dịch nhanh.</p></label>
+    <details class="advanced"><summary>▸ ⚙️ Tùy chọn nâng cao: Giữ nguyên tên riêng / chiêu thức (không dịch)</summary>
+      <label><input id="keepNames" type="checkbox" checked> Giữ nguyên tên riêng, tên nhân vật</label>
+      <label><input id="keepSkills" type="checkbox" checked> Giữ nguyên tên chiêu thức / kỹ năng</label>
+      <label>Danh sách từ cần giữ nguyên (phân cách bằng dấu phẩy)<input id="customTerms" type="text" placeholder="Ví dụ: Ender Dragon, Nether, Steve"></label>
+      <label id="apiKeyWrap" hidden>Gemini API key của bạn<input id="apiKey" type="password" placeholder="Nhập API key — không chia sẻ cho người khác"></label>
+    </details>
+    <button class="primary" id="translateBtn" disabled>Dịch sang Tiếng Việt →</button>
+    <div class="toast" id="status" aria-live="polite"></div>
+    <div class="result" id="result"><b>Kết quả / trạng thái xử lý</b><pre id="resultText"></pre></div>
+    <aside class="donate">
+      <h3>☕ Ủng hộ kinh phí duy trì & nâng cấp Web</h3>
+      <p>Web dịch hoàn toàn miễn phí cho cộng đồng. Mọi sự ủng hộ của bạn đều giúp duy trì máy chủ và nâng cấp AI dịch mượt hơn sau này!</p>
+      <button class="donate-btn" id="donateBtn">💛 Quét mã QR Donate</button>
+      <button class="copy-btn" id="copyBtn">📋 Copy STK: <span id="account">100882196674</span></button>
+      <div class="small">Thông tin ủng hộ là nội dung mẫu theo ảnh tham khảo; hãy thay bằng thông tin của bạn trước khi công khai.</div>
+    </aside>
+    <p class="footnote">Hỗ trợ addon lồng nhiều addon con (modpack) và world template (.mctemplate). Bản dịch tự động bằng AI — giữ nguyên cấu trúc lệnh và code trong game.</p>
+  </section>
+  <section class="hot" id="addon">
+    <div class="hot-head"><span>🔥 Addon Hot trên Dark Fire</span><a href="#addon">Xem tất cả →</a></div>
+    <div class="addon-grid">
+      <article class="addon"><div class="addon-art">🐉</div><div class="addon-body"><strong>Addon Lục Đại Thần Long (Rồng Phương Đông)</strong><span class="small">Addon nổi bật · Minecraft Bedrock</span></div></article>
+      <article class="addon"><div class="addon-art">🌌</div><div class="addon-body"><strong>Shader thế giới huyền ảo</strong><span class="small">Shader · Minecraft Bedrock</span></div></article>
+    </div>
+  </section>
+  <footer>DARK FIRE · ADDON MCPE VIỆT HÓA AI</footer>
+</main>
+<script>
+const input=document.getElementById('fileInput'),drop=document.getElementById('drop'),title=document.getElementById('dropTitle'),sub=document.getElementById('dropSub'),btn=document.getElementById('translateBtn'),notice=document.getElementById('notice'),status=document.getElementById('status'),result=document.getElementById('result'),resultText=document.getElementById('resultText'),apiWrap=document.getElementById('apiKeyWrap');
+let selectedFile=null;
+const maxSize=80*1024*1024,allowed=['.mcaddon','.mcpack','.mcworld','.mctemplate','.zip'];
+function choose(file){if(!file)return;const ext='.'+(file.name.split('.').pop()||'').toLowerCase();if(!allowed.includes(ext)){notice.textContent='Định dạng file chưa được hỗ trợ.';return}if(file.size>maxSize){notice.textContent='File quá lớn (giới hạn 80MB).';selectedFile=null;btn.disabled=true;return}selectedFile=file;notice.textContent='Đã chọn file thành công.';title.textContent=file.name;sub.textContent=(file.size/1024/1024).toFixed(2)+' MB · Sẵn sàng';btn.disabled=false;status.textContent=''}
+drop.addEventListener('click',()=>input.click());drop.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();input.click()}});
+input.addEventListener('change',e=>choose(e.target.files[0]));
+['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('drag')}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('drag')}));
+drop.addEventListener('drop',e=>choose(e.dataTransfer.files[0]));
+document.querySelectorAll('input[name="mode"]').forEach(r=>r.addEventListener('change',()=>{document.querySelectorAll('.choice').forEach(c=>c.classList.toggle('selected',c.querySelector('input').checked));apiWrap.hidden=document.querySelector('input[name="mode"]:checked').value!=='gemini'}));
+btn.addEventListener('click',()=>{if(!selectedFile)return;const mode=document.querySelector('input[name="mode"]:checked').value;if(mode==='gemini'&&!document.getElementById('apiKey').value.trim()){status.textContent='Vui lòng nhập Gemini API key trong phần tùy chọn nâng cao.';return}status.textContent='File đã sẵn sàng. Để dịch nội dung thực tế, cần kết nối API máy chủ xử lý addon.';result.classList.add('show');resultText.textContent='Tệp: '+selectedFile.name+'\\nDung lượng: '+(selectedFile.size/1024/1024).toFixed(2)+' MB\\nChế độ: '+mode+'\\nGiữ nguyên tên riêng: '+document.getElementById('keepNames').checked+'\\nGiữ nguyên chiêu thức: '+document.getElementById('keepSkills').checked+'\\n\\nGiao diện đã nhận file. Chức năng dịch AI cần backend riêng để giải nén addon, trích xuất văn bản, gọi dịch vụ dịch và đóng gói lại file.'});
+document.getElementById('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('account').textContent);status.textContent='Đã sao chép số tài khoản.'}catch(e){status.textContent='Không thể sao chép tự động trên trình duyệt này.'}});
+document.getElementById('donateBtn').addEventListener('click',()=>alert('Hãy thêm ảnh QR Donate của bạn vào website trước khi sử dụng nút này.'));
+</script>
+</body>
+</html>
